@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d36">
+  <meta name="description" content="El Marketing del Píxel: podcast sobre marketing, tecnología y videojuegos.">
+  <title>El Marketing del Píxel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="#inicio" aria-label="El Marketing del Píxel, inicio">
+      <span class="brand-mark">◉</span><span>EL MARKETING<br><b>DEL PÍXEL.</b></span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#calendario">Calendario</a>
+      <a href="#episodios">Episodios</a><a href="#podcast">El podcast</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="inicio">
+      <div class="eyebrow">MARKETING · TECNOLOGÍA · VIDEOJUEGOS</div>
+      <h1>Las ideas también<br>tienen su propio <em>píxel.</em></h1>
+      <p>Un espacio para escuchar, descubrir y conversar sobre el universo del marketing y los videojuegos.</p>
+      <a class="button light" href="#episodios">Descubrir episodios <span>↗</span></a>
+      <div class="hero-orb" aria-hidden="true">PX</div>
+    </section>
+
+    <section class="section wrap">
+      <div class="section-heading"><div><div class="eyebrow dark">PARA EMPEZAR</div><h2>Último episodio incorporado</h2></div><span class="section-note">ARCHIVO</span></div>
+      <article class="featured" id="featured"></article>
+    </section>
+
+    <section class="section wrap" id="calendario">
+      <div class="section-heading"><div><div class="eyebrow dark">NO TE PIERDAS NADA</div><h2>Calendario editorial</h2></div></div>
+      <div class="calendar-card">
+        <div class="calendar-controls"><button id="prev-month" aria-label="Mes anterior">←</button><h3 id="month-label"></h3><button id="next-month" aria-label="Mes siguiente">→</button></div>
+        <div class="weekdays"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+        <div class="days" id="calendar-days"></div>
+        <p class="calendar-legend"><i></i> Episodio publicado <span>Las próximas fechas se anunciarán aquí.</span></p>
+        <div class="day-detail" id="day-detail" aria-live="polite">Selecciona un día para consultar las publicaciones.</div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="episodios">
+      <div class="section-heading"><div><div class="eyebrow dark">ESCUCHA Y DESCUBRE</div><h2>Biblioteca de episodios</h2></div></div>
+      <div class="episode-list" id="episode-list"></div>
+      <p class="small-note">Estamos incorporando el archivo histórico. Por ahora aparece el episodio cuya información ya hemos verificado.</p>
+    </section>
+
+    <section class="section wrap" id="podcast">
+      <div class="about-card">
+        <div class="eyebrow">EL PROYECTO</div>
+        <h2>El Marketing del Píxel</h2>
+        <p>Un podcast de Javier para explorar el marketing, la tecnología y los videojuegos. Aquí encontrarás los episodios, sus fechas y los próximos estrenos.</p>
+        <div class="outlinks">
+          <a href="https://javlied.substack.com" target="_blank" rel="noopener">Substack ↗</a>
+          <a href="https://javlied.substack.com/p/el-marketing-del-pixel-episodio-40" target="_blank" rel="noopener">Episodio 40 ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer"><span>EL MARKETING DEL PÍXEL</span><span>Una idea en cada episodio.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
