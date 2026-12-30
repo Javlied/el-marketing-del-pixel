@@ -1,9 +1,470 @@
 [
   {
+    "season": 1,
+    "number": 15,
+    "title": "Marketing 2026",
+    "date": "2026-01-07",
+    "duration": "27:43",
+    "description": "¡Buenas a todos y feliz año!",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 16,
+    "title": "Juegos 2026",
+    "date": "2026-01-13",
+    "duration": "12:18",
+    "description": "Los juegos que más espero de este 2026, sean con fecha exacta o sin fecha.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 17,
+    "title": "Reuniones",
+    "date": "2026-01-20",
+    "duration": "9:05",
+    "description": "En el programa de hoy hablamos de las reuniones que realiza el equipo de marketing mientras suceden acciones realizadas que…",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 18,
+    "title": "Developer Direct Enero 2026",
+    "date": "2026-01-27",
+    "duration": "15:53",
+    "description": "En este programa hablamos del evento de enero de Xbox, el Developer Direct.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 19,
+    "title": "Demos en videojuegos",
+    "date": "2026-02-03",
+    "duration": "13:27",
+    "description": "Hablamos de la demo del videojuego como acción de marketing, los tipos que hay y cuándo es beneficioso…",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 20,
+    "title": "Nintendo Direct Partner Showcase 2026",
+    "date": "2026-02-10",
+    "duration": "14:12",
+    "description": "Hablamos del Nintendo Direct Partner Showcase, de sus anuncios y cómo ha sido su marketing de cara a los trailers y…",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 21,
+    "title": "State of Play Febrero 2026",
+    "date": "2026-02-17",
+    "duration": "14:12",
+    "description": "En este episodio comentamos el marketing de estos State of Play más generales, además de la situación de Sony y los…",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 22,
+    "title": "Crisol Theater of Idols",
+    "date": "2026-02-24",
+    "duration": "10:25",
+    "description": "En el programa de reflexiono y analizo uno de mis juegos más esperados: Crisol Theater of Idols.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 23,
+    "title": "Metacritic y las notas",
+    "date": "2026-03-03",
+    "duration": "9:45",
+    "description": "Hoy hablamos de las notas de los videojuegos y cómo influyen de cara en la vida del producto.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 24,
+    "title": "El Día de Lanzamiento",
+    "date": "2026-03-10",
+    "duration": "11:06",
+    "description": "Hoy hablamos del día de lanzamiento de un videojuego y cómo se vive desde dentro.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 25,
+    "title": "Project Helix primera info",
+    "date": "2026-03-17",
+    "duration": "12:13",
+    "description": "En el programa de hoy hablamos de la primera información de Project Helix, el nuevo cacharro de Microsoft.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 26,
+    "title": "DLSS5 y sus implicaciones",
+    "date": "2026-03-24",
+    "duration": "9:07",
+    "description": "En el programa de hoy hablamos del DLSS 5 y de cómo esto es el primer paso de la muerte del arte en el videojuego.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 27,
+    "title": "Los Secretos de Krat de Adrián Suárez",
+    "date": "2026-03-31",
+    "duration": "10:09",
+    "description": "Hoy es un episodio distinto, hoy comentamos y reflexionamos sobre el nuevo libro de Adrián Suárez, alias Nuevbeits, que hab…",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 28,
+    "title": "Super Mario Galaxy La Película",
+    "date": "2026-04-07",
+    "duration": "10:43",
+    "description": "En este programa hablamos del marketing de la nueva peli de Super Mario, además de qué me ha parecido la película.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 29,
+    "title": "¿Es accesible el videojuego?",
+    "date": "2026-04-14",
+    "duration": "13:31",
+    "description": "En el programa de hoy hablamos si el videojuego sigue teniendo un acceso fácil para el usuario de a pie de calle y del…",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 30,
+    "title": "Tiendas de videojuegos en España",
+    "date": "2026-04-21",
+    "duration": "10:15",
+    "description": "En el programa de hoy hablamos sobre la situación de las tiendas en España y el marketing que realizan.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 31,
+    "title": "Anuncio Assassins Creed Black Flag Resynced",
+    "date": "2026-04-28",
+    "duration": "9:49",
+    "description": "En el programa de hoy hablamos del anuncio del remake de Assassins Creed Black Flag Resynced y cómo afecta en el…",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 32,
+    "title": "Asha Sharma y Xbox",
+    "date": "2026-05-05",
+    "duration": "10:28",
+    "description": "En el programa de hoy hablamos de los últimos cambios en Xbox y las acciones realizadas de Asha Sharma.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 33,
+    "title": "El Marketing en Verano",
+    "date": "2026-05-12",
+    "duration": "8:40",
+    "description": "¿Cómo es el verano en el mundo del Marketing?",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 34,
+    "title": "GTA VI y su futuro Marketing",
+    "date": "2026-05-19",
+    "duration": "11:35",
+    "description": "¿Cómo será el verano con GTA VI y su Marketing?",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 35,
+    "title": "Predicciones Eventos de Junio 2026",
+    "date": "2026-05-26",
+    "duration": "15:23",
+    "description": "El Junio más jugón en este podcast.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 36,
+    "title": "Mixtape y los juegos experiencia",
+    "date": "2026-06-02",
+    "duration": "11:58",
+    "description": "Mixtape y los juegos experiencia siempre hacen ruido en la industria, ¿por qué?",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 37,
+    "title": "Especial NO E3",
+    "date": "2026-06-09",
+    "duration": "28:25",
+    "description": "El NO E3, la fiesta de los videojuegos.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 38,
+    "title": "Nintendo Direct Junio 2026",
+    "date": "2026-06-16",
+    "duration": "13:13",
+    "description": "Nintendo Ocarina of Ports.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 39,
+    "title": "Despidos Masivos",
+    "date": "2026-06-23",
+    "duration": "13:49",
+    "description": "La felicidad de la semana del NO E3 se paga cara en la industria.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
     "number": 40,
     "title": "Steam Machine y GTA VI",
     "date": "2026-06-30",
-    "url": "https://javlied.substack.com/p/el-marketing-del-pixel-episodio-40",
-    "platform": "Substack"
+    "duration": "11:13",
+    "description": "Reserva la desesperación, porque la situación y el futuro no son buenos.",
+    "url": "https://javlied.substack.com/p/el-marketing-del-pixel-episodio-40"
+  },
+  {
+    "season": 1,
+    "number": 41,
+    "title": "Playstation Mata el Físico",
+    "date": "2026-07-07",
+    "duration": "11:47",
+    "description": "Adiós al disco.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 42,
+    "title": "3.200 despidos en XBOX",
+    "date": "2026-07-14",
+    "duration": "10:30",
+    "description": "Continúa la sangría.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 43,
+    "title": "La ilusión por jugar",
+    "date": "2026-07-21",
+    "duration": "9:35",
+    "description": "Ilusión existente o inexistente, esa es la cuestión.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 44,
+    "title": "Top10 Juegos Mitad 2026",
+    "date": "2026-07-30",
+    "duration": "9:07",
+    "description": "Aun lo malo que se avecina, la alegría no para.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 45,
+    "title": "Las ventas del videojuego",
+    "date": "2026-08-04",
+    "duration": "10:46",
+    "description": "Vender bien o mal, esa es la cuestión.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 46,
+    "title": "GTA VI y Netflix",
+    "date": "2026-08-12",
+    "duration": "14:29",
+    "description": "Esto sí que es Stranger Things.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 47,
+    "title": "Predicciones Gamescom 2026",
+    "date": "2026-08-18",
+    "duration": "8:09",
+    "description": "Vamos a ver qué puede traernos el Geoff desde la Gamescom.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 48,
+    "title": "Opening Night Live 2026; GTA VI y Netflix",
+    "date": "2026-08-29",
+    "duration": "10:00",
+    "description": "Geoff y GTA, líderes de la semana de los videojuegos de agosto.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 1,
+    "number": 49,
+    "title": "Año 1",
+    "date": "2026-09-02",
+    "duration": "11:47",
+    "description": "1 año desde que inició el viaje.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 1,
+    "title": "State of Play Septiembre 2026",
+    "date": "2026-09-07",
+    "duration": "6:16",
+    "description": "Nueva temporada, nuevas aventuras.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 2,
+    "title": "Nintendo Directs Septiembre 2026, Kojima y Blizzcon 2026",
+    "date": "2026-09-16",
+    "duration": "15:21",
+    "description": "Menú del día completo con mucho marketing y mucho juego.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 3,
+    "title": "Ventas y Marketing Septiembre 2026",
+    "date": "2026-09-23",
+    "duration": "13:35",
+    "description": "Marketing sazonado con Ventas.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 4,
+    "title": "Despidos en Xbox",
+    "date": "2026-09-29",
+    "duration": "11:20",
+    "description": "Otra ronda de despidos más.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 5,
+    "title": "Marvel Lobezno",
+    "date": "2026-10-07",
+    "duration": "14:39",
+    "description": "La aguja dinámica no es muy dinámica en sus raíles.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 6,
+    "title": "Juegos Octubre 2026",
+    "date": "2026-10-13",
+    "duration": "15:08",
+    "description": "Otro mes que no para ni el marketing ni los videojuegos.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 7,
+    "title": "Final Fantasy Resonance",
+    "date": "2026-10-20",
+    "duration": "17:27",
+    "description": "Los cristales vuelven a sonar.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 8,
+    "title": "El Videojuego está cambiando",
+    "date": "2026-10-27",
+    "duration": "10:41",
+    "description": "El videojuego ni se crea ni se destruye, se transforma.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 9,
+    "title": "WoW Forever y Zelda Ocarina of Time",
+    "date": "2026-11-03",
+    "duration": "10:46",
+    "description": "Viaje nostálgico al ritmo de la Ocarina en el mundo de WoW.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 10,
+    "title": "Disfruta el Videojuego",
+    "date": "2026-11-10",
+    "duration": "11:31",
+    "description": "Agarra el mando o teclado y ratón y disfruta.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 11,
+    "title": "Lanzamiento GTA VI",
+    "date": "2026-11-17",
+    "duration": "14:26",
+    "description": "Ya está aquí, ya llegó, el marketing descomunal.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 12,
+    "title": "Nominados TGA 2026",
+    "date": "2026-11-24",
+    "duration": "14:18",
+    "description": "Otro año más nuevos nominados al frente de la estatuilla.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 13,
+    "title": "Mis Votos TGA 2026",
+    "date": "2026-12-01",
+    "duration": "27:01",
+    "description": "El día de las elecciones pero de videojuegos.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 14,
+    "title": "Kirby GKC/Zelda Ocarina of Time/Predicciones TGA 2026",
+    "date": "2026-12-08",
+    "duration": "24:38",
+    "description": "Jueguitos de ahora y del futuro, algunos en Game Key Card y otros no.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 15,
+    "title": "The Game Awards 2026",
+    "date": "2026-12-15",
+    "duration": "23:20",
+    "description": "Día de celebración.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 16,
+    "title": "Wrapped 2026 Parte 1",
+    "date": "2026-12-22",
+    "duration": "12:17",
+    "description": "El Mix en su parte 1, como las pelis de antaño.",
+    "url": "https://javlied.substack.com/archive"
+  },
+  {
+    "season": 2,
+    "number": 17,
+    "title": "Wrapped 2026 Parte 2",
+    "date": "2026-12-29",
+    "duration": "18:05",
+    "description": "Wrapped aquí, Wrapped allá con mucho juegazo.",
+    "url": "https://javlied.substack.com/archive"
   }
 ]
